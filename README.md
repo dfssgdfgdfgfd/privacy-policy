@@ -31,6 +31,6 @@
     <p>Вы можете запросить удаление своих данных, связавшись с нами по email.</p>
     
     <h2>5. Контакты</h2>
-    <p>Email: support@yourgame.com</p>
+    <p>Email: smiseriovisgames@gmail.com</p>
 </body>
 </html>
